@@ -1,9 +1,9 @@
 {
-  "code": 310,
-  "name": "3.1",
-  "url": "https://raw.githubusercontent.com/sabbirahmadrayhan9694-lgtm/amar-ai-updates/main/amar-ai-310.apk",
-  "sha256": "373d407a89bb04d91f29ff63ddcc9f47c16022a398d9f52a2ca7fc1bf6840cf2",
+  "code": 400,
+  "name": "4.0",
+  "url": "https://raw.githubusercontent.com/sabbirahmadrayhan9694-lgtm/amar-ai-updates/main/amar-ai-400.apk",
+  "sha256": "1bd6d173a8bdb9cf76b35d9edb35b4e146958fc8cea22a87c419371924dc42bd",
   "notes": [
-    "AI icons load by themselves, new Pictures page"
+    "Skills, notices and licenses"
   ]
 }
