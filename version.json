@@ -1,9 +1,10 @@
 {
-  "code": 600,
-  "name": "6.0",
-  "url": "https://raw.githubusercontent.com/sabbirahmadrayhan9694-lgtm/amar-ai-updates/main/amar-ai-600.apk",
-  "sha256": "adcf78dea16fe551bf03a171392d4e27ca3b4bd41fc1aa28cfb050e7bc57a9c7",
+  "code": 610,
+  "name": "6.1",
+  "url": "https://raw.githubusercontent.com/sabbirahmadrayhan9694-lgtm/amar-ai-updates/main/amar-ai-610.apk",
+  "sha256": "e17e549c707d755ea422bb3186523ed62b07f91cac829278a7e113622ee73b0f",
+  "size": 7409425,
   "notes": [
-    "Learn page, AI teamwork, best answer and reminders"
+    "Update progress page, and safer downloads"
   ]
 }
