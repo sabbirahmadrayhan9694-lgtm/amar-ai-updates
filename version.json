@@ -1,9 +1,9 @@
 {
-  "code": 400,
-  "name": "4.0",
-  "url": "https://raw.githubusercontent.com/sabbirahmadrayhan9694-lgtm/amar-ai-updates/main/amar-ai-400.apk",
-  "sha256": "1bd6d173a8bdb9cf76b35d9edb35b4e146958fc8cea22a87c419371924dc42bd",
+  "code": 500,
+  "name": "5.0",
+  "url": "https://raw.githubusercontent.com/sabbirahmadrayhan9694-lgtm/amar-ai-updates/main/amar-ai-500.apk",
+  "sha256": "18af2019f39eee2523c4b3d88e9c90129a4353440f80f285bdbffecf3aba679e",
   "notes": [
-    "Skills, notices and licenses"
+    "New Create page, AI list, Library, voice typing and file saving"
   ]
 }
