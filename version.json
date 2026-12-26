@@ -1,10 +1,10 @@
 {
-  "code": 620,
-  "name": "6.2",
-  "url": "https://raw.githubusercontent.com/sabbirahmadrayhan9694-lgtm/amar-ai-updates/main/amar-ai-620.apk",
-  "sha256": "580f092676e389af0cef94b95348a9ea7d848a9b130a54c96604a26b8db7a901",
-  "size": 7413581,
+  "code": 630,
+  "name": "6.3",
+  "url": "https://raw.githubusercontent.com/sabbirahmadrayhan9694-lgtm/amar-ai-updates/main/amar-ai-630.apk",
+  "sha256": "25b1f578efd81c93dd60ad028b4031288652ff9d2c8c0d5bca63daf23a6a990a",
+  "size": 7414689,
   "notes": [
-    "Learn now shows only AI videos"
+    "Clearer update page"
   ]
 }
